@@ -12,13 +12,13 @@ Ik heb mijn wiki ingedeeld volgens de developers lifecycle:
 <br>
 [🫧 - Analyse](https://github.com/moonlightlizaa/server-side-rendering/wiki/Analyse)
 <br>
-[🫧 - Ontwerpen](https://github.com/moonlightlizaa/server-side-rendering/wiki/Ontwerpen)
+[🌷 - Ontwerpen](https://github.com/moonlightlizaa/server-side-rendering/wiki/Ontwerpen)
 <br>
-[🌷 - Bouwen](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen)
+[🫧 - Bouwen](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen)
 <br>
-[🫧 - Integreren](https://github.com/moonlightlizaa/server-side-rendering/wiki/Integreren)
+[🌷 - Integreren](https://github.com/moonlightlizaa/server-side-rendering/wiki/Integreren)
 <br>
-[🌷 - Testen](https://github.com/moonlightlizaa/server-side-rendering/wiki/Testen)
+[🫧 - Testen](https://github.com/moonlightlizaa/server-side-rendering/wiki/Testen)
 <br>
 
 ***
