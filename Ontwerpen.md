@@ -15,6 +15,10 @@ Ik heb ook een mobiele versie van mijn ontwerp in Figma gemaakt.
 
 <img width="1200" alt="Screenshot 2022-10-03 at 6 45 13 PM" src="https://user-images.githubusercontent.com/106411511/193633051-7e9b68c3-0450-4565-b24e-abc8b579f92a.png">
 
+
+***
+
+
 Hier heb ik mijn schets voor de tablet versie op Figma gemaakt. Ik heb een landscape versie maar ook een vertical versie voor de iPad, omdat sommige gebruikers de iPad omdraaien.
 
 <img width="1200" alt="Screenshot 2022-10-03 at 6 47 41 PM" src="https://user-images.githubusercontent.com/106411511/193633353-112abd98-f6d3-4ca2-977c-fa8accd63a10.png">
