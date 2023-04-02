@@ -52,3 +52,7 @@ Ik gebruik hiervoor (bijna) altijd dezelfde media queries en zet ze ook alvast k
 
 Hierdoor is mijn website te gebruiken op telefoons, tablets en laptops. Ik test dit tijdens het bouwen met [Polypane](https://polypane.app/) (we love web van 18 januari) maar ook om het even op verschillende apparaten die ik thuis heb te openen. 
 
+Voor mijn mobile design zijn de methodes te zien in 1 column, daarna is het voor de iPad/tablet in 2 columns of 3 (ligt eraan welke je hebt en hoe je scherm gebruikt: horizontaal of verticaal). Voor laptop/ desktop is het 3 columns, maar ik denk erover na om het voor nog grotere schermen te veranderen naar 4, maar voor nu heb ik dat nog niet gedaan. 
+
+![wiki-bouwen-5](https://user-images.githubusercontent.com/106411511/229350022-7e417491-9438-4aa2-89a9-2a6d15a6ed5d.jpg)
+
