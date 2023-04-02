@@ -66,11 +66,13 @@ Het belangrijkste was het toevoegen van mijn methodes in mijn `index.ejs`
 
 Als het method object een template bevat met een URL van de image, dan wordt deze template image gebruikt als de bron van de image `(<img src="<%= method.template.url %>" alt="Voorbeeld van <%= method.title%>">)` Zo niet, dan wordt er de placeholder image gebruikt `(<img src="/assets/placeholder.jpg" alt="Placeholder Image">)`.
 
-
+3. Met `<h2><%= method.title %></h2>` heb ik ervoor gezorgd dat de namen van de methodes ook zichtbaar werden onder de afbeelding. 
 
 
 ![wiki-bouwen-6](https://user-images.githubusercontent.com/106411511/229350595-7cd02c38-7fd2-4112-9f9a-700f5d796021.png)
 
+
+In mijn screenshot hierboven zie je ook de CSS die ik heb toegepast op de methodes. Dit is de CSS van mijn mobile versie. Voor mijn grotere schermen heb ik gebruik gemaakt van een CSS Grid. 
 
 ## Laad meer knop
 
