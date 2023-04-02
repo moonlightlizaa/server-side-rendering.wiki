@@ -1,6 +1,7 @@
 # Analyse
 
-Ik heb tijdens mijn analyse fase gekeken naar de bedoeling van de opdracht en al mijn gegevens verzameld.
+Ik heb tijdens mijn analyse fase gekeken naar de bedoeling van de opdracht en al mijn gegevens verzameld. 
+
 
 ## User Story
 
@@ -21,5 +22,8 @@ Deze feedback is vooral handig om mee te nemen tijdens deze sprint, omdat ik ver
 
 ## Visual Thinking API
 
-Ik heb ook gekeken naar hoe de API inelkaar zit en gekeken wat de mogelijkheden zijn. Het is mij opgevallen dat er meerdere tekenmethodes zijn toegevoegd, maar sommige nog niet helemaal aangevult zijn. 
+Ik heb ook gekeken naar hoe de API in elkaar zit en gekeken wat de mogelijkheden zijn. Het is mij opgevallen dat er meerdere tekenmethodes zijn toegevoegd, maar sommige nog niet helemaal aangevuld zijn. 
 
+## Prototype & Styleguide
+
+Ik weet nog van de vorige sprints dat Visual Thinking al een prototype met een design en styleguide had. Hierdoor hoefde ik niet zelf helemaal een design from scratch te maken. Ik heb wel in het verleden responsive ontwerpen gemaakt, omdat het prototype alleen een versie had voor een laptop. 
