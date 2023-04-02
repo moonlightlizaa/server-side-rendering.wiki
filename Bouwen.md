@@ -4,7 +4,7 @@ Hier hou ik mijn bouwfase bij. Ik heb hier gedocumenteerd hoe mijn nieuwe versie
 
 ### Inhoudsopgave
 
-[Basics: Server side 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen/_edit#basics-server-side)
+[Basics: Server side 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#basics-server-side)
 
 ## Basics: Server side
 
