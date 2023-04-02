@@ -60,9 +60,9 @@ Voor mijn mobile design zijn de methodes te zien in 1 column, daarna is het voor
 
 Het belangrijkste was het toevoegen van mijn methodes in mijn `index.ejs`
 
-1. Ik heb als eerst 
-2. 
-3. Ik heb ook een placeholder image toegevoegd voor de methodes die nog geen afbeelding hebben. Deze placeholder image heb ik zelf gemaakt in photoshop, zodat het wel nog in de huisstijl past. Ik heb hiervoor een if else statement gebruikt en die werkt als volgt: 
+1. Ik heb alle methodes op de pagina gekregen met behulp van een JavaScript loop (forEach) om elk method object in de methods array te doorlopen.
+
+2. Ik heb ook een placeholder image toegevoegd voor de methodes die nog geen afbeelding hebben. Deze placeholder image heb ik zelf gemaakt in photoshop, zodat het wel nog in de huisstijl past. Ik heb hiervoor een if else statement gebruikt en die werkt als volgt: 
 
 Als het method object een template bevat met een URL van de image, dan wordt deze template image gebruikt als de bron van de image `(<img src="<%= method.template.url %>" alt="Voorbeeld van <%= method.title%>">)` Zo niet, dan wordt er de placeholder image gebruikt `(<img src="/assets/placeholder.jpg" alt="Placeholder Image">)`.
 
