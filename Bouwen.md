@@ -26,9 +26,13 @@ Als eerste heb ik mijn API URL gedefineerd met daarin de URL naar de Visual Thin
 ![wiki-bouwen copy](https://user-images.githubusercontent.com/106411511/229347802-a9bf6035-d7ae-4e07-ac6f-633929c9f83e.jpg)
 
 
-## Partials 
+## Partials: Head & Custom Properties 
 
-Ik heb als eerste mijn head partial gemaakt. Hierin heb ik (naast de link naar CSS, fonts en JS files) de navigatie van mijn website staan, zodat ik dit niet steeds opnieuw hoef te maken.
+Ik heb als eerste mijn head partial gemaakt. Hierin heb ik (naast de link naar CSS, fonts en JS files) de navigatie van mijn website staan, zodat ik dit niet steeds opnieuw hoef te maken. Ook heb ik meteen voor de belangrijke kleuren en fonts van Visual Thinking custom properties gemaakt. 
+
+Dit is vooral handig om te gebruiken, omdat het makkelijk is om dingen aan te passen die ik vaak heb gebruikt. 
+
+![wiki-bouwen-3](https://user-images.githubusercontent.com/106411511/229349643-2ab2dcbd-e914-4fb0-808e-838fde7cad3c.jpg)
 
 
 ## Media Queries: Mobile first
