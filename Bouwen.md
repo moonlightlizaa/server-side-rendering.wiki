@@ -9,7 +9,8 @@ Ik heb een paar dingen nog kunnen overnemen van mijn oude Visual Thinking projec
 [Basics: Server side 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#basics-server-side)
 <br>
 [Partials: Head & Custom Properties 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#partials-head--custom-properties)
-
+<br>
+[Media Queries: Mobile First 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#media-queries-mobile-first)
 
 ## Basics: Server side
 
