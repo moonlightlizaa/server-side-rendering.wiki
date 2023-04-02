@@ -1,6 +1,6 @@
 # Testen
 
-Ik heb verschillende testen uitgevoerd op mijn profile card. Hier heb ik mijn bevindingen gedocumenteerd en eventueel ook verwerkt als er iets mis was.
+Ik heb verschillende testen uitgevoerd op mijn webpagina voor Visual Thinking. Hier heb ik mijn bevindingen gedocumenteerd en eventueel ook verwerkt als er iets mis was.
 
 ## Lighthouse
 
