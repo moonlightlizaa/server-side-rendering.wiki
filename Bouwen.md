@@ -2,9 +2,12 @@
 
 Hier hou ik mijn bouwfase bij. Ik heb hier gedocumenteerd hoe mijn nieuwe versie van visual thinking heb gemaakt ! 🌷
 
+Ik heb een paar dingen nog kunnen overnemen van mijn oude Visual Thinking project van de vorige sprints, maar een groot deel daarvan heb ik ook nog moeten aanpassen, omdat ik er nu achter ben gekomen dat sommige dingen op een andere manier konden. 
+
 ### Inhoudsopgave
 
 [Basics: Server side 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#basics-server-side)
+Partials
 
 ## Basics: Server side
 
@@ -20,9 +23,25 @@ Als eerste heb ik mijn API URL gedefineerd met daarin de URL naar de Visual Thin
 <br>
 `const url = "https://api.visualthinking.fdnd.nl/api/v1/methods?first=100";`
 
-
 ![wiki-bouwen copy](https://user-images.githubusercontent.com/106411511/229347802-a9bf6035-d7ae-4e07-ac6f-633929c9f83e.jpg)
 
 
+## Partials 
 
+Ik heb als eerste mijn head partial gemaakt. Hierin heb ik (naast de link naar CSS, fonts en JS files) de navigatie van mijn website staan, zodat ik dit niet steeds opnieuw hoef te maken.
+
+
+## Media Queries: Mobile first
+
+Na de workshop in sprint 6 over Mobile First beginnen ben ik erachter gekomen dat ik het makkelijker vind om mobile first te beginnen dus heb ik het vanaf dat moment ook zo gelaten. 
+
+Ik gebruik hiervoor (bijna) altijd dezelfde media queries en zet ze ook alvast klaar in mijn CSS. het gaat hier om de volgende: 
+
+`@media (min-width: 31em) `
+
+`@media (min-width: 45em) `
+
+`@media (min-width: 68em)`
+
+Hierdoor is mijn website te gebruiken op telefoons, tablets en laptops. Ik test dit tijdens het bouwen met [Polypane](https://polypane.app/) (we love web van 18 januari) maar ook om het even op verschillende apparaten die ik thuis heb te openen. 
 
