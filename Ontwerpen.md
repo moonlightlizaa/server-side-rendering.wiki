@@ -4,6 +4,8 @@ De opdrachtgever had eigenlijk al een prototype aangeleverd, maar er miste respo
 
 ## Schetsen 
 
+Ik heb deze schetsen gemaakt op mijn iPad met de app GoodNotes
+
 ### Mobile versie
 ![Visual Thinking 2 0-2](https://user-images.githubusercontent.com/106411511/229374393-c5ad2a04-910e-4914-960d-24bf710474c1.jpg)
 ### Tablet versie
