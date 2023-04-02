@@ -14,3 +14,7 @@ Ik kan wel door mijn navigatie menu heen gaan en mijn filter menu. Mijn filter m
 
 Ik neem dit mee naar de volgende sprint. 
 
+## Responsive
+
+Ik heb gekeken of mijn website ook nog werkt op andere apparaten. Ik heb hiervoor gebruik gemaakt van Polypane en ook beschikbare apparaten die ik heb. Er zijn wel nog een paar dingen die ik moet aanpassen, zoals de grootte van de tekst op sommige plekken en op sommige momenten gaan de titels van mijn methodes soms overelkaar heen. 
+
