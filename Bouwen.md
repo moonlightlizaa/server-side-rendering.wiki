@@ -13,6 +13,8 @@ Ik heb een paar dingen nog kunnen overnemen van mijn oude Visual Thinking projec
 [Media Queries: Mobile First 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#media-queries-mobile-first)
 <br>
 [Methodes Toevoegen 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#methodes-toevoegen)
+<br>
+[Laad meer knop 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#laad-meer-knop)
 
 ## Basics: Server side
 
