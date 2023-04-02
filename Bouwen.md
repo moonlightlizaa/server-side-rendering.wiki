@@ -56,3 +56,26 @@ Voor mijn mobile design zijn de methodes te zien in 1 column, daarna is het voor
 
 ![wiki-bouwen-5](https://user-images.githubusercontent.com/106411511/229350022-7e417491-9438-4aa2-89a9-2a6d15a6ed5d.jpg)
 
+## Methodes toevoegen 
+
+Het belangrijkste was het toevoegen van mijn methodes in mijn `index.ejs`
+
+1. Ik heb als eerst 
+2. 
+3. Ik heb ook een placeholder image toegevoegd voor de methodes die nog geen afbeelding hebben. Deze placeholder image heb ik zelf gemaakt in photoshop, zodat het wel nog in de huisstijl past. Ik heb hiervoor een if else statement gebruikt en die werkt als volgt: 
+
+Als het method object een template bevat met een URL van de image, dan wordt deze template image gebruikt als de bron van de image `(<img src="<%= method.template.url %>" alt="Voorbeeld van <%= method.title%>">)` Zo niet, dan wordt er de placeholder image gebruikt `(<img src="/assets/placeholder.jpg" alt="Placeholder Image">)`.
+
+
+
+
+![wiki-bouwen-6](https://user-images.githubusercontent.com/106411511/229350595-7cd02c38-7fd2-4112-9f9a-700f5d796021.png)
+
+
+## Laad meer knop
+
+Ik heb ook een laad meer knop toegevoegd, want op dit moment laat het heel veel methodes zien in 1 keer. Ik heb met JavaScript (en een klein beetje hulp van ChatGPT toen het even niet werkte) ervoor gezorgd dat het er eerst 12 laat zien en als je op de laad meer knop klikt alle andere methodes erbij komen. Ondertussen veranderd te laad meer knop in een laad minder knop en kan je weer terug gaan naar het zien van 12 methodes.
+
+
+
+
