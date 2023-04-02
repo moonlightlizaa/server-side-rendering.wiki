@@ -82,6 +82,7 @@ In mijn screenshot hierboven zie je ook de CSS die ik heb toegepast op de method
 
 Ik heb ook een laad meer knop toegevoegd, want op dit moment laat het heel veel methodes zien in 1 keer. Ik heb met JavaScript (en een klein beetje hulp van ChatGPT toen het even niet werkte) ervoor gezorgd dat het er eerst 12 laat zien en als je op de laad meer knop klikt alle andere methodes erbij komen. Ondertussen veranderd te laad meer knop in een laad minder knop en kan je weer terug gaan naar het zien van 12 methodes.
 
+![laadmeer](https://user-images.githubusercontent.com/106411511/229351675-1a182bbe-76ba-43c5-aa88-24d617ec2782.jpg)
 
 
 
