@@ -7,7 +7,9 @@ Ik heb een paar dingen nog kunnen overnemen van mijn oude Visual Thinking projec
 ### Inhoudsopgave
 
 [Basics: Server side 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#basics-server-side)
-Partials
+<br>
+[Partials: Head & Custom Properties 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Bouwen#partials-head--custom-properties)
+
 
 ## Basics: Server side
 
