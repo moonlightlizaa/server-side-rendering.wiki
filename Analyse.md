@@ -46,8 +46,7 @@ Opdrachtgever: Charley Muhren & Justus Sturkenboom
 Versie: 2.0
 
 ## Contactgegevens 
-Contact gaat via Microsoft Teams en wegens omstandigheden op dit moment alleen met Justus Sturkenboom. 
-De datum van de aanvraag is op Maandag **26 September 2022** en de deadline voor de eerste oplevering is Vrijdag **14 Oktober 2022**
+Contact gaat via Microsoft Teams.
 
 ## Achtergrondinformatie 
 Charley Muhren is een ontwerper, illustrator, visual thinker en ook een docent bij de opleiding Communication and Multimedia Design aan de Hogeschool van Amsterdam.  Charley onderzocht welke tekenmethodes geschikt zouden zijn voor studenten en docenten om te gebruiken tijdens hun studie. Zij wilt graag dat visual thinking vaker gebruikt word op het hoger onderwijs. (Visual Thinking is het gebruik van beelden om je ideeën, concepten en plannen te beschrijven.)
