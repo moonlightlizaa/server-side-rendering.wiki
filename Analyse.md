@@ -4,10 +4,11 @@ Ik heb tijdens mijn analyse fase gekeken naar de bedoeling van de opdracht en al
 
 [User Story 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Analyse#user-story)
 <br>
-[Debriefing 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Analyse#debriefing)
-<br>
 [Visual Thinking: Miro Board](https://github.com/moonlightlizaa/server-side-rendering/wiki/Analyse#visual-thinking-miro-board)
 <br>
+[Visual Thinking API](https://github.com/moonlightlizaa/server-side-rendering/wiki/Analyse#visual-thinking-api)
+<br>
+[Debriefing 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Analyse#debriefing)
 
 
 ## User Story
