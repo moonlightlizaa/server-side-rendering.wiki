@@ -3,6 +3,7 @@
 Ik heb tijdens mijn analyse fase gekeken naar de bedoeling van de opdracht en al mijn gegevens verzameld. 
 
 [User Story 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Analyse#user-story)
+<br>
 [Debriefing 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Analyse#debriefing)
 
 
