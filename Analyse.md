@@ -39,6 +39,8 @@ Datum: Maandag 6 maart 2023
 
 Opdrachtgever: Charley Muhren & Justus Sturkenboom
 
+Versie: 2.0
+
 ## Contactgegevens 
 Contact gaat via Microsoft Teams en wegens omstandigheden op dit moment alleen met Justus Sturkenboom. 
 De datum van de aanvraag is op Maandag **26 September 2022** en de deadline voor de eerste oplevering is Vrijdag **14 Oktober 2022**
