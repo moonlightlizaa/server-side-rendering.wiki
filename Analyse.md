@@ -35,7 +35,7 @@ Project: Visual Thinking
 
 Frontender: Eliza Lacroes
 
-Datum: Maandag 26 September 2022
+Datum: Maandag 6 maart 2023
 
 Opdrachtgever: Charley Muhren & Justus Sturkenboom
 
@@ -73,6 +73,4 @@ De gebruikers van Visual Thinking in het HBO zijn studenten en docenten.
 Voordat ik was begonnen met schetsen heb ik eerst alles wat de opdrachtgever heeft aangeleverd even bestudeerd. Er is een stylesheet en een prototype aangeleverd. Hierin kan ik zien wat de vormgeving voor het project is. Er is van het prototype geen responsive versie dus dat zou ik zelf moeten schetsen en ontwerpen. 
 
 ## Content Verzamelen
-In de eerste week was ik begonnen met het maken van schetsen en het verzamelen van content. De opdrachtgever had al een prototype aangeleverd op Figma en hier heb ik eerst alle logo's, afbeeldingen en tekst uit verzameld en in mappen geplaatst. Deze heb ik uiteindelijk verplaatst naar mijn assets map.
-
-<img width="646" alt="Screenshot 2022-10-03 at 3 04 07 PM" src="https://user-images.githubusercontent.com/106411511/193583390-2c0fcdba-f3aa-49e0-a916-c5e46cf7c61d.png">
+Visual Thinking heeft een styleguide en een API. 
