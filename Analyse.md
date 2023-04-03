@@ -3,6 +3,9 @@
 Ik heb tijdens mijn analyse fase gekeken naar de bedoeling van de opdracht en al mijn gegevens verzameld. 
 
 
+[Debriefing 🌷](https://github.com/moonlightlizaa/server-side-rendering/wiki/Analyse#debriefing)
+
+
 ## User Story
 
 Als eerste heb ik een user story gekozen uit de [backlog](https://github.com/orgs/fdnd-agency/projects/7) van Visual Thinking. Ik heb gekozen om te werken aan de user story: **"Als student wil ik eenvoudig alle werkvormen kunnen verkennen zodat ik er een kan uitkiezen die bij mijn tekendoel past"**
